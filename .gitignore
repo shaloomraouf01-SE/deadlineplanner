@@ -1,0 +1,14 @@
+# Firebase config must not be shared publicly (Lab 9)
+app/google-services.json
+google-services.json
+
+# Android Studio / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
